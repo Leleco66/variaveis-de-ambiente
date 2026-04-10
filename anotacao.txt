@@ -1,0 +1,9 @@
+Express para criar o servidor 
+
+CORS para dar acesso no html para acessar as rotas do servidor
+
+Doteenv variaveirs de ambiente
+
+NODEMON para RODAR o servidor sem precisar parar 
+
+NPM run dev 
